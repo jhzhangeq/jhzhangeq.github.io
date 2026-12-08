@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jiahao Zhang</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Jiahao Zhang</h1>
+  <nav>
+    <a class="active" href="index.html">About</a>
+    <a href="publications.html">Publications</a>
+    <a href="working-papers.html">Working Papers</a>
+    <a href="fieldwork.html">Field Work</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+  <div class="about">
+    <a class="side" href="images/fieldwork/71.jpg"><img src="images/fieldwork/71.jpg" alt=""></a>
+    <div class="text">
+      <p>I am a graduate student in Sociology and Demography at the University at Albany, State University of New York.
+      My research examines political economy, energy transition, environmental economics, public policy, and human mobility, using causal inference, deep learning, spatial econometrics, and network analysis.</p>
+      <p>
+        Department of Sociology<br>
+        University at Albany, SUNY<br>
+        Albany, NY 12222<br>
+        Email: <a class="email" href="mailto:jzhang50@albany.edu">jzhang50@albany.edu</a>
+      </p>
+
+      <h2>Research Interests</h2>
+      <p>Political Economy, Energy Transition, Environmental Economics, Public Policy, Computational Social Science, Human Mobility</p>
+
+      <h2>Research Methods</h2>
+      <p>Causal Inference, Deep Learning, Spatial Econometrics, Complex Networks, Multimodal LLMs, AI Agent Systems, Remote Sensing</p>
+    </div>
+  </div>
+</div></main>
+<footer><div class="wrap">&copy; Jiahao Zhang</div></footer>
+<script>
+document.querySelectorAll('.abs-btn').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var box = document.getElementById(b.getAttribute('aria-controls'));
+    var open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', open ? 'false' : 'true');
+    box.hidden = open;
+    b.textContent = open ? 'Abstract' : 'Hide abstract';
+  });
+});
+</script>
+</body>
+</html>
