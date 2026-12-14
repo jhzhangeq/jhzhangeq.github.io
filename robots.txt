@@ -1,0 +1,13 @@
+# Archive and AI-training crawlers: stay out entirely
+User-agent: archive.org_bot
+User-agent: ia_archiver
+User-agent: CCBot
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Disallow: /
+
+# Search engines may read pages, so they can see the "noindex" tag on each page
+User-agent: *
+Allow: /
